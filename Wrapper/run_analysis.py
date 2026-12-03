@@ -669,7 +669,7 @@ def make_rvgaia_datasheets(system,outputloc,inputloc,datafile,Jitter=True,studen
     loc = inputloc
     posterior_file = pd.read_csv(loc+'posterior_file.csv')
 
-    posterior_file['Jitter'] = posterior_file['Jitter_GAIA']
+    posterior_file['jitter'] = posterior_file['Jitter_GAIA']
     if studentT:
         posterior_file['nu'] = posterior_file['nu_GAIA']
     posterior_file.to_csv(loc+'posterior_file.csv')
