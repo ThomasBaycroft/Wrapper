@@ -22,10 +22,12 @@ class ET_planets():
         self.T0 = self.ETdata['T0']
         self.sigT0 = self.ETdata['sigT0']
         if ref_T_type=='first':
-            self.ref_T = self.T0[0]
+            self.ref_T = self.T0[0].copy()
         self.num_bodies = 0
         self.planet_orbits = []
-        
+
+    def set_ref_T(self,value):
+        self.ref_T = value
         
     def add_ephemeris(self,ephem1,ephem2=0,ephem3=0):
         
